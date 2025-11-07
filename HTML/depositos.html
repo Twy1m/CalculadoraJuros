@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../index.css">
+    <script src="../calc1.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+    <h1><strong>APLICAÇÃO COM<br>DEPOSITOS REGULARES</strong></h1>
+    <div class="grid-template">
+        <div class="grid">
+            <div class="flexbox">
+
+                <label for="N1">Digite o número de meses</label><br>
+                <input type="text" id="N1" placeholder="Ex: 3"><br>
+
+                <label for="I1">Digite o valor do juros por mês (Use <Strong>Ponto</Strong> ao invés de <strong>Virgula</strong>)</label><br>
+                <input type="text" id="I1" placeholder="Ex: 1.1"><br>
+
+                <label for="P1">Digite o número do valor dos depósitos regulares</label><br>
+                <input type="text" id="P1" placeholder="Ex: 450"><br>
+                
+                <div id="res"></div>
+
+                <button onclick="calcDepositosRegulares()">Calcular</button>
+            </div>
+        </div>
+    </div>
+    <div class="home">
+        <nav>
+            <a href="../index.html"><i class="fa-solid fa-house"></i>Voltar ao Início</a>
+        </nav>
+    </div>
+</body>
+</html>
